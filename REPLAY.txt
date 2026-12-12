@@ -1,0 +1,30 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking Pattern
+Checking Width
+Checking Bound
+Checking Window
+Checking Realization
+Change.all_lengths {k : ℕ} {r : ℝ} (hk : 1 ≤ k) (hr : 0 ≤ r) (hu : r ≤ 1) :
+  (∀ (n : ℕ), Realizes k n (toe r)) ↔ r * (↑k + 1) ≤ ↑k - 1
+Change.robust {k : ℕ} {r : ℝ} {s : Finset ℕ} {E : ℕ → Word k → Word k → ℝ} (h : Tests k r s E) (L : ℕ → Finset ℕ)
+  (size : ∀ o ∈ s, (L o).card ≤ k) (ε : ℝ) (he : ∀ i ≤ k, err s E L i ≤ ε) : (r ^ k) ^ 2 ≤ (↑k + 1) ^ 2 * ε
+'Change.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Change.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Change.pattern_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Change.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Change.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Change.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Change.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Change.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Change.all_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Change.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Change.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Change.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Change.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Change.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Change.product_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+Certificate n=8 k=3 r=1/2: 62 weighted supports
+232 exact Gram and completeness tests passed
+Rejected missing tail and fixed cut
+Checked JLRS sufficient-test miss, above-threshold failure and short-length exception
+Binary64 conflates 1/2 and 1/2 + 10^-20. Exact converse separates them at n=10^20.
